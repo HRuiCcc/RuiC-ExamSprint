@@ -1,0 +1,722 @@
+{
+  "title": "英语考前冲刺",
+  "demo": true,
+  "focus": 5,
+  "rules": [
+    {
+      "text": "先看空格在句中的位置，再决定要用哪种词性。",
+      "topic": 2
+    },
+    {
+      "text": "每个分句先找谓语，再看其余动词和名词的主被动关系。",
+      "topic": 5
+    },
+    {
+      "text": "遇到长句先划分从句，读出主干，再把修饰语放回去。",
+      "topic": 10
+    }
+  ],
+  "topics": [
+    {
+      "title": "词根与词缀",
+      "section": "构词与搭配",
+      "parents": [],
+      "rule": "从 predict 开始，先加 -able 得到“可预测的”，再加 un- 表示否定。",
+      "trap": "加了 un-，词义反过来，词性仍是形容词。",
+      "evidence": [
+        {
+          "ref": "D01:6",
+          "quote": "The suffix -able turns predict into an adjective. The prefix un- reverses its meaning.",
+          "mark": "un- reverses its meaning"
+        }
+      ],
+      "sentence": "unpredictable",
+      "parts": [
+        [
+          "un",
+          "否定前缀",
+          "m",
+          "最后加上 un-，否定整个 predictable。"
+        ],
+        [
+          "predict",
+          "动词词基",
+          "v",
+          "先认出 predict，意思是“预测”。"
+        ],
+        [
+          "able",
+          "形容词后缀",
+          "c",
+          "predict 加 -able，得到“可以预测的”。"
+        ]
+      ],
+      "translation": "难以预测的",
+      "join": "",
+      "quiz": {
+        "question": "Which word means “无法预测的”？",
+        "options": [
+          "prediction",
+          "unpredictable",
+          "predictably"
+        ],
+        "answer": 1,
+        "hint": "意思里有否定。",
+        "why": "un- 否定 predictable。prediction 是名词，predictably 是副词。"
+      }
+    },
+    {
+      "title": "词性转换",
+      "section": "构词与搭配",
+      "parents": [
+        1
+      ],
+      "rule": "动词后要找宾语时，先看空格前有没有冠词或形容词，再选合适的名词形式。",
+      "trap": "不要见到动词就填副词。副词不能在这里充当 provide 的直接宾语。",
+      "evidence": [
+        {
+          "ref": "D02:14",
+          "quote": "The article a and the adjective clear both point to a singular countable noun.",
+          "mark": "a singular countable noun"
+        }
+      ],
+      "sentence": "The report provides a clear explanation.",
+      "parts": [
+        [
+          "The report",
+          "主语",
+          "s",
+          "谁提供了解释？这份报告。"
+        ],
+        [
+          "provides",
+          "谓语",
+          "v",
+          "provide 是及物动词，后面接宾语。"
+        ],
+        [
+          "a clear",
+          "限定与修饰",
+          "m",
+          "冠词和形容词都指向后面的名词。"
+        ],
+        [
+          "explanation.",
+          "宾语中心词",
+          "o",
+          "explain 变成 explanation，表示解释。"
+        ]
+      ],
+      "translation": "报告给出了清晰的解释。",
+      "join": " ",
+      "quiz": {
+        "question": "We need a detailed ___ of the plan.",
+        "options": [
+          "describe",
+          "descriptive",
+          "description"
+        ],
+        "answer": 2,
+        "hint": "空前有 a 和 detailed。",
+        "why": "description 是名词，能作为 need 的宾语中心词。"
+      }
+    },
+    {
+      "title": "介词搭配",
+      "section": "构词与搭配",
+      "parents": [
+        2
+      ],
+      "rule": "look forward to 里的 to 是介词，后接名词、代词或动名词。",
+      "trap": "把 seeing 换成 the trip 试试。能接名词，说明这个 to 不引出动词原形。",
+      "evidence": [
+        {
+          "ref": "D03:27",
+          "quote": "这个介词搭配近五年考了三次，特别爱挖坑。先判断 to 的身份，再看后面能不能接动词原形。",
+          "mark": "近五年考了三次，特别爱挖坑"
+        }
+      ],
+      "sentence": "We look forward to seeing you again.",
+      "parts": [
+        [
+          "We",
+          "主语",
+          "s",
+          "发出期待的是我们。"
+        ],
+        [
+          "look forward",
+          "谓语部分",
+          "v",
+          "和后面的 to 合在一起表示期待。"
+        ],
+        [
+          "to",
+          "介词",
+          "m",
+          "属于固定搭配，不能当成不定式标志。"
+        ],
+        [
+          "seeing you again.",
+          "介词宾语",
+          "o",
+          "seeing 是动名词，整个短语作介词宾语。"
+        ]
+      ],
+      "translation": "我们期待再次见到你。",
+      "join": " ",
+      "quiz": {
+        "question": "I look forward to ___ from you.",
+        "options": [
+          "hearing",
+          "hear",
+          "heard"
+        ],
+        "answer": 0,
+        "hint": "试着用 your reply 替换空格及其后面的词。",
+        "why": "to 是介词，后接 hearing。讲义中的次数为模拟批注，不是历年考情统计。"
+      }
+    },
+    {
+      "title": "主谓一致",
+      "section": "句子成分",
+      "parents": [
+        2
+      ],
+      "rule": "先圈出主语中心词，再判断谓语的单复数。中间的介词短语可以暂时括起来。",
+      "trap": "of 后的复数名词离动词近，却不决定这里的谓语形式。",
+      "evidence": [
+        {
+          "ref": "D04:12",
+          "quote": "The subject is the key, not the boxes. Remove the of-phrase before checking agreement.",
+          "mark": "the key, not the boxes"
+        }
+      ],
+      "sentence": "The key to these boxes is missing.",
+      "parts": [
+        [
+          "The key",
+          "主语中心",
+          "s",
+          "key 是单数，决定谓语也用单数。"
+        ],
+        [
+          "to these boxes",
+          "介词短语",
+          "m",
+          "说明是哪把钥匙，可以暂时略过。"
+        ],
+        [
+          "is",
+          "系动词",
+          "v",
+          "主语是 key，选 is。"
+        ],
+        [
+          "missing.",
+          "表语",
+          "o",
+          "表示钥匙不见了。"
+        ]
+      ],
+      "translation": "这些箱子的钥匙不见了。",
+      "join": " ",
+      "quiz": {
+        "question": "The color of the walls ___ changed.",
+        "options": [
+          "have",
+          "has",
+          "are"
+        ],
+        "answer": 1,
+        "hint": "先划掉 of the walls。",
+        "why": "主语中心词 color 是单数，完成时用 has changed。"
+      }
+    },
+    {
+      "title": "非谓语动词",
+      "section": "句子成分",
+      "parents": [
+        4
+      ],
+      "rule": "先找到主句谓语，再问修饰语和名词是什么关系。笔记是被写下的，所以用 written。",
+      "trap": "written 没有独立承担时态。把它还原成 that were written，就能看出被动关系。",
+      "evidence": [
+        {
+          "ref": "D05:18",
+          "quote": "The past participle written modifies notes. It has a passive meaning here. The main verb is reveal.",
+          "mark": "written modifies notes"
+        },
+        {
+          "ref": "D08:34",
+          "quote": "The person walking home must also be the subject of the main clause in this sentence.",
+          "mark": "person walking home"
+        }
+      ],
+      "sentence": "The notes written by Ella reveal a pattern that most readers miss.",
+      "parts": [
+        [
+          "The notes",
+          "主语",
+          "s",
+          "谁揭示了规律？主语中心词是复数名词 notes。"
+        ],
+        [
+          "written by Ella",
+          "过去分词短语",
+          "m",
+          "笔记被 Ella 写下。这里相当于 that were written by Ella，放在 notes 后面修饰它。"
+        ],
+        [
+          "reveal",
+          "主句谓语",
+          "v",
+          "谁在做什么？notes reveal。去掉两段修饰语，谓语仍然成立。"
+        ],
+        [
+          "a pattern",
+          "宾语",
+          "o",
+          "reveal 后面回答“揭示了什么”，答案是一个规律。"
+        ],
+        [
+          "that most readers miss.",
+          "定语从句",
+          "c",
+          "that 指代 pattern，在从句中作 miss 的宾语。most readers 是从句主语。"
+        ]
+      ],
+      "translation": "埃拉写的笔记揭示了一个大多数读者都会忽略的规律。",
+      "join": " ",
+      "quiz": {
+        "question": "The letter ___ by Mia arrived today.",
+        "options": [
+          "writing",
+          "written",
+          "wrote"
+        ],
+        "answer": 1,
+        "hint": "信和写之间，谁是动作的承受者？",
+        "why": "信是被写的。arrived 已经是主句谓语，所以用过去分词 written 修饰 letter。"
+      }
+    },
+    {
+      "title": "定语从句",
+      "section": "句子成分",
+      "parents": [
+        4,
+        5
+      ],
+      "rule": "先找先行词，再把它放回从句。缺宾语时，限制性定语从句中的关系代词通常可以省略。",
+      "trap": "省掉 that 后容易误以为句子有两个主句谓语。",
+      "evidence": [
+        {
+          "ref": "D06:8",
+          "quote": "In the clause that we borrowed, the missing object of borrowed is the book.",
+          "mark": "the missing object of borrowed"
+        }
+      ],
+      "sentence": "The book that we borrowed contains three maps.",
+      "parts": [
+        [
+          "The book",
+          "主语",
+          "s",
+          "先行词是 book。"
+        ],
+        [
+          "that we borrowed",
+          "定语从句",
+          "c",
+          "还原为 we borrowed the book，that 在从句中作宾语。"
+        ],
+        [
+          "contains",
+          "主句谓语",
+          "v",
+          "主语是单数 book，谓语用 contains。"
+        ],
+        [
+          "three maps.",
+          "宾语",
+          "o",
+          "书里有三张地图。"
+        ]
+      ],
+      "translation": "我们借的那本书里有三张地图。",
+      "join": " ",
+      "quiz": {
+        "question": "Which word can be omitted in “The film that I saw won”?",
+        "options": [
+          "film",
+          "saw",
+          "that"
+        ],
+        "answer": 2,
+        "hint": "I saw 后缺宾语。",
+        "why": "that 在限制性定语从句中作 saw 的宾语，因此可以省略。"
+      }
+    },
+    {
+      "title": "主干与修饰",
+      "section": "复杂结构",
+      "parents": [
+        4,
+        6
+      ],
+      "rule": "先提取谁做了什么，再把时间、地点和修饰语逐一放回去。",
+      "trap": "介词后面的名词不一定是主语。主句的主语要和谓语动词配得上。",
+      "evidence": [
+        {
+          "ref": "D04:31",
+          "quote": "Set aside the opening phrase and the phrase beginning with near. Read the remaining clause aloud.",
+          "mark": "Read the remaining clause aloud"
+        }
+      ],
+      "sentence": "After the storm, volunteers near the river cleared the path.",
+      "parts": [
+        [
+          "After the storm,",
+          "时间状语",
+          "m",
+          "交代清理发生的时间。"
+        ],
+        [
+          "volunteers",
+          "主语",
+          "s",
+          "真正行动的是志愿者。"
+        ],
+        [
+          "near the river",
+          "后置修饰",
+          "m",
+          "说明是哪一群志愿者。"
+        ],
+        [
+          "cleared",
+          "谓语",
+          "v",
+          "动词过去式，表示清理。"
+        ],
+        [
+          "the path.",
+          "宾语",
+          "o",
+          "被清理的是小路。"
+        ]
+      ],
+      "translation": "风暴过后，河边的志愿者清理了小路。",
+      "join": " ",
+      "quiz": {
+        "question": "After lunch, students in our class planted trees. 主干是哪一项？",
+        "options": [
+          "Students planted trees.",
+          "Lunch planted trees.",
+          "Our class planted trees."
+        ],
+        "answer": 0,
+        "hint": "先把时间状语和 in our class 括起来。",
+        "why": "students 是主语，planted 是谓语，trees 是宾语。"
+      }
+    },
+    {
+      "title": "虚拟语气",
+      "section": "复杂结构",
+      "parents": [
+        4
+      ],
+      "rule": "想象过去没有发生的事，条件从句常用 had done，主句用 would have done 表示本会发生的结果。",
+      "trap": "别把表示过去假设的 had left 和表示现在假设的 left 混在一起。",
+      "evidence": [
+        {
+          "ref": "D07:16",
+          "quote": "For an unreal past condition, use the past perfect in the if-clause and would have plus a past participle in the result.",
+          "mark": "past perfect in the if-clause"
+        }
+      ],
+      "sentence": "If we had left earlier, we would have caught the train.",
+      "parts": [
+        [
+          "If we had left earlier,",
+          "条件从句",
+          "c",
+          "用 had left 表示与过去事实不同的假设。"
+        ],
+        [
+          "we",
+          "主语",
+          "s",
+          "结果分句的主语仍是我们。"
+        ],
+        [
+          "would have caught",
+          "谓语",
+          "v",
+          "would have 加过去分词，表示本可以发生的结果。"
+        ],
+        [
+          "the train.",
+          "宾语",
+          "o",
+          "赶上的是那趟火车。"
+        ]
+      ],
+      "translation": "要是我们早一点出发，当时就能赶上火车了。",
+      "join": " ",
+      "quiz": {
+        "question": "If I ___ the sign yesterday, I would have stopped.",
+        "options": [
+          "see",
+          "had seen",
+          "would see"
+        ],
+        "answer": 1,
+        "hint": "昨天已经过去了，主句说的是未实现的结果。",
+        "why": "与过去事实相反的条件从句用过去完成时，选 had seen。"
+      }
+    },
+    {
+      "title": "部分倒装",
+      "section": "复杂结构",
+      "parents": [
+        4,
+        8
+      ],
+      "rule": "否定副词置于句首并修饰整个分句时，把助动词提到主语前。原句没有助动词时按时态补 do、does 或 did。",
+      "trap": "有了 did，后面的实义动词要恢复原形。",
+      "evidence": [
+        {
+          "ref": "D07:35",
+          "quote": "When never opens the clause for emphasis, move the auxiliary before the subject.",
+          "mark": "move the auxiliary before the subject"
+        }
+      ],
+      "sentence": "Never have I seen such a view.",
+      "parts": [
+        [
+          "Never",
+          "前置否定词",
+          "m",
+          "把 never 移到句首表示强调。"
+        ],
+        [
+          "have",
+          "前置助动词",
+          "v",
+          "来自现在完成时 have seen。"
+        ],
+        [
+          "I",
+          "主语",
+          "s",
+          "主语放在助动词之后。"
+        ],
+        [
+          "seen",
+          "实义动词",
+          "v",
+          "过去分词和 have 共同构成谓语。"
+        ],
+        [
+          "such a view.",
+          "宾语",
+          "o",
+          "指眼前的风景。"
+        ]
+      ],
+      "translation": "我从没见过这样的景色。",
+      "join": " ",
+      "quiz": {
+        "question": "Rarely ___ such a clear answer.",
+        "options": [
+          "I heard",
+          "did I heard",
+          "did I hear"
+        ],
+        "answer": 2,
+        "hint": "否定副词提前，注意过去时由谁承担。",
+        "why": "did 已经体现过去时，后面要用动词原形 hear。"
+      }
+    },
+    {
+      "title": "长难句拆解",
+      "section": "综合应用",
+      "parents": [
+        5,
+        6,
+        7
+      ],
+      "rule": "分别框住 which 和 that 引出的两个从句。去掉插入的定语从句，再看主句谓语后面接了什么。",
+      "trap": "that 后面是宾语从句，直接删掉会丢失研究结论。",
+      "evidence": [
+        {
+          "ref": "D06:33",
+          "quote": "The which-clause adds background. The that-clause gives the content of the finding.",
+          "mark": "gives the content of the finding"
+        }
+      ],
+      "sentence": "The study, which lasted a year, showed that sleep improves memory.",
+      "parts": [
+        [
+          "The study,",
+          "主语",
+          "s",
+          "句子讲的是这项研究。"
+        ],
+        [
+          "which lasted a year,",
+          "定语从句",
+          "c",
+          "补充说明持续时间，两侧的逗号标出边界。"
+        ],
+        [
+          "showed",
+          "主句谓语",
+          "v",
+          "主句说研究表明了什么。"
+        ],
+        [
+          "that sleep improves memory.",
+          "宾语从句",
+          "o",
+          "整个从句作 showed 的宾语。sleep 是从句主语，improves 是谓语。"
+        ]
+      ],
+      "translation": "这项历时一年的研究表明，睡眠能改善记忆。",
+      "join": " ",
+      "quiz": {
+        "question": "The team, which met weekly, found that costs fell. 哪部分交代发现？",
+        "options": [
+          "that costs fell",
+          "which met weekly",
+          "weekly"
+        ],
+        "answer": 0,
+        "hint": "哪个片段能回答 found what？",
+        "why": "that costs fell 说明发现的内容，which met weekly 只补充开会频率。"
+      }
+    },
+    {
+      "title": "两种 used to",
+      "section": "综合应用",
+      "parents": [
+        3,
+        5
+      ],
+      "rule": "used to do 表示过去常做，be used to doing 表示习惯于做。先检查 used 前有没有 be，再看句意。",
+      "trap": "be used to do 也可能表示“被用来做”。先问主语是使用者还是工具。",
+      "evidence": [
+        {
+          "ref": "D08:19",
+          "quote": "She is used to working late. Compare this with a lamp that is used to light the room.",
+          "mark": "is used to working late"
+        }
+      ],
+      "sentence": "She is used to working late.",
+      "parts": [
+        [
+          "She",
+          "主语",
+          "s",
+          "主语是人。"
+        ],
+        [
+          "is used",
+          "系表结构",
+          "v",
+          "在这里表示习惯。"
+        ],
+        [
+          "to",
+          "介词",
+          "m",
+          "这里的 to 后接名词性成分。"
+        ],
+        [
+          "working late.",
+          "介词宾语",
+          "o",
+          "working 是动名词。"
+        ]
+      ],
+      "translation": "她习惯了工作到很晚。",
+      "join": " ",
+      "quiz": {
+        "question": "He used to ___ here, but now he lives abroad.",
+        "options": [
+          "living",
+          "live",
+          "lived"
+        ],
+        "answer": 1,
+        "hint": "过去住这里，现在住国外。",
+        "why": "表示过去的习惯或状态，用 used to 加动词原形。"
+      }
+    },
+    {
+      "title": "分词逻辑主语",
+      "section": "综合应用",
+      "parents": [
+        5,
+        7,
+        10
+      ],
+      "rule": "句首分词短语通常和主句共用一个逻辑主语。把主句主语放到分词前，读一遍看动作是否合理。",
+      "trap": "如果主语是钥匙，就无法执行“走回家”这个动作。",
+      "evidence": [
+        {
+          "ref": "D08:34",
+          "quote": "The person walking home must also be the subject of the main clause in this sentence.",
+          "mark": "the subject of the main clause"
+        }
+      ],
+      "sentence": "Walking home, Lena noticed a key on the pavement.",
+      "parts": [
+        [
+          "Walking home,",
+          "分词作状语",
+          "m",
+          "表示和主句动作同时发生，逻辑主语应是人。"
+        ],
+        [
+          "Lena",
+          "主语",
+          "s",
+          "Lena 既在走路，又看到了钥匙。"
+        ],
+        [
+          "noticed",
+          "谓语",
+          "v",
+          "过去式，承担主句时态。"
+        ],
+        [
+          "a key",
+          "宾语",
+          "o",
+          "被注意到的是一把钥匙。"
+        ],
+        [
+          "on the pavement.",
+          "地点状语",
+          "m",
+          "交代钥匙所在的位置。"
+        ]
+      ],
+      "translation": "莉娜走回家时，注意到人行道上有一把钥匙。",
+      "join": " ",
+      "quiz": {
+        "question": "Walking to school, ___.",
+        "options": [
+          "the rain began",
+          "my bag broke",
+          "I saw a fox"
+        ],
+        "answer": 2,
+        "hint": "哪一个主语能执行 walk？",
+        "why": "I 能作 walking 的逻辑主语。其他选项会让雨或书包去走路。"
+      }
+    }
+  ]
+}
