@@ -1,18 +1,22 @@
 # 临时抱佛脚 · Exam Sprint
 
+[English](README.en.md) | **中文**
+
+> 一个**通用 Agent Skill**：不挑宿主，也不绑定任何一家模型——任何能读 `SKILL.md`、执行本地命令的 Agent 都能用。
+
 把散落在讲义里的考点变成一份能点、能查、能做题的离线课件。考试前只有一晚，可以先顺着思维导图了解全局，再拆掉最难的几句，最后对照老师原话查漏补缺。
 
 [下载互动课件](https://raw.githubusercontent.com/HRuiCcc/RuiC-ExamSprint/main/example/lesson.html) · [查看五页 A4 复习单](example/review.pdf) · [查看示例资料](example/materials) · [下载项目 ZIP](https://github.com/HRuiCcc/RuiC-ExamSprint/archive/refs/heads/main.zip)
 
-## 用豆包工作安装
+## 🚀 安装
 
-在支持本地文件和命令执行的电脑版「豆包工作」里发送下面这句。
+skill 本体就是 `SKILL.md` + Markdown + 一个纯 Python 脚本，**不挑宿主，也不绑定任何一家模型**——只要宿主能读 `SKILL.md`、执行本地命令，并且能在工作区读写文件，就能用。把仓库根目录放进宿主的 skills 目录即可（目录名即 skill 名；通用约定是 `~/.agents/skills/`，别的宿主换成自己的 skills 目录即可），建议目录名为 `exam-sprint`，并确认根目录下的 `SKILL.md`、`scripts` 和 `assets` 都在。已有同名文件时保留自己的修改。重开任务后，可直接点名「临时抱佛脚」或 `exam-sprint`。不同宿主的安装入口和技能目录可能不同，按它的技能安装方式放置即可。
 
-> 帮我部署 GitHub 上 HRuiCcc/RuiC-ExamSprint 这个技能，安装名称用 exam-sprint。
+也可以直接对常用的 Agent 说：
 
-如果客户端需要指定安装目录，让它将仓库根目录作为 exam-sprint 技能文件夹，并确认能找到根目录下的 SKILL.md、scripts 和 assets。保留已有同名文件的修改。重开工作任务后，可直接点名「临时抱佛脚」或 exam-sprint。不同客户端的安装入口和技能目录可能不同。
+> 把 GitHub 上 HRuiCcc/RuiC-ExamSprint 安装成名为 exam-sprint 的技能，放进你的 skills 目录。
 
-把自己的讲义拖进输入框，试试这句话。
+装好后，把自己的讲义拖进输入框，试试这句话：
 
 > 用临时抱佛脚整理这批资料。我只有一晚，先画出能展开的知识地图。重点讲清非谓语动词，逐句拆主干、修饰和从句。每个考点给一条原文和页码，保留老师的批注，再出一道题。最后给我能离线打开的互动课件和一份适合 A4 打印的复习单。
 
@@ -51,3 +55,19 @@ python3 scripts/sprint.py build build/index/sources.json example/course.json -o 
 - 单文件课件会内嵌导入的全部文本，适合个人离线复习。分享前请确认拥有相应权利，避免公开私人笔记。宿主 AI 如何处理附件取决于其设置。
 - 页面无远程脚本、无埋点。进度、错题和笔记保存在当前浏览器。朗读使用本机英语语音，设备没有可用语音时可继续阅读。
 - PDF 按文件中的实际页序计数。Word 和文本用段组定位。双栏、扫描件、公式与手写批注可能提取不全。核验通过只表示原文文字匹配，讲解和推理仍需对照上下文。
+
+---
+
+## 许可
+
+[MIT](LICENSE) © 2026 HRuiCcc
+
+---
+
+## 赞赏支持
+
+<div align="center">
+  <img src="assets/wechat-donate.png" width="300" alt="微信赞赏码" />
+  <p><strong>微信扫码赞赏</strong></p>
+  <p>微号：<strong>hrc_rch</strong>（说明来意）</p>
+</div>
